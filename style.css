@@ -1,0 +1,24 @@
+body {
+  background-color: rgb(41, 33, 33);
+}
+div{
+  background-color: rgb(123, 22, 22);
+    display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+}
+
+ol {
+  background-color: rgba(60, 72, 82, 0.542);
+  padding: 4rem;
+  color: rgb(217, 153, 108);
+  border: 10px double rgb(255, 167, 167);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+h1 {
+  color: beige;
+  text-align: center;
+}
